@@ -1,0 +1,8 @@
+{
+  "name": "vibestream",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "npx --yes serve dist -l 3333"
+  }
+}
